@@ -7,7 +7,7 @@
 <svelte:head>
   <link rel="icon" href={favicon} />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
     rel="stylesheet"
   />
 </svelte:head>
